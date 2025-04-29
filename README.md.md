@@ -5,7 +5,7 @@
 * https://github.com/Stupendos
 * https://github.com/Vladislav-Lisin
 # Стек технологий:
-* Язык программирования: Java
+* Язык программирования: Java 17
 * Фреймворк: Spring Boot
 * Базы данных: PostgreSQL
 * Миграции: Liquibase
